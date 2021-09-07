@@ -14,3 +14,4 @@ These instructions were provided by [Dan Rhatigan](https://github.com/danrhatiga
 
 6. That’ll give you the color SVG art, and then you have to ungroup all the artworks and start merging and removing elements as needed to create the black-only fallback artwork.
 
+![waving flag diagram](https://github.com/adobe-fonts/noto-emoji-svg/blob/master/waving_flag_diagram.png)
