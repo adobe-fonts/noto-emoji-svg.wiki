@@ -1,1 +1,1 @@
-Welcome to the noto-emoji-svg wiki!
+* [Steps for creating the waving flag effect in Adobe Illustrator](https://github.com/adobe-fonts/noto-emoji-svg/wiki/Waving-flag-effect)
